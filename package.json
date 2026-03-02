@@ -1,0 +1,30 @@
+{
+  "name": "gulp-project",
+  "version": "1.0.0",
+  "description": "Projeto com Gulp para compilação SASS, compressão de imagens e minificação de JavaScript",
+  "main": "gulpfile.js",
+  "scripts": {
+    "start": "gulp",
+    "build": "gulp --series sass images scripts",
+    "sass": "gulp sass",
+    "images": "gulp images",
+    "scripts": "gulp scripts"
+  },
+  "devDependencies": {
+    "gulp": "^4.0.2",
+    "gulp-imagemin": "^7.1.0",
+    "gulp-sass": "^5.1.0",
+    "gulp-uglify": "^3.0.2",
+    "imagemin-mozjpeg": "^10.0.0",
+    "imagemin-pngquant": "^9.0.2",
+    "sass": "^1.97.3"
+  },
+  "keywords": [
+    "gulp",
+    "sass",
+    "imagemin",
+    "uglify"
+  ],
+  "author": "",
+  "license": "MIT"
+}
